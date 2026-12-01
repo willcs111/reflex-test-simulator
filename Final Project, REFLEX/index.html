@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflex Test Simulator</title>
+    <!-- External CSS file link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>⚡ Reflex Test Simulator</h1>
+            <p>Test your reaction speed. Click the box as soon as it turns green!</p>
+        </header>
+
+        <!-- Structure 1 & 2: Text Entry & Dropdown Selection -->
+        <section class="controls-panel">
+            <div class="input-group">
+                <label for="player-name">Player Name:</label>
+                <input type="text" id="player-name" placeholder="Enter your name" maxlength="15">
+            </div>
+
+            <div class="input-group">
+                <label for="difficulty-select">Difficulty (Delay Range):</label>
+                <select id="difficulty-select">
+                    <option value="easy">Easy (1.5s - 3.0s)</option>
+                    <option value="medium" selected>Medium (1.0s - 4.0s)</option>
+                    <option value="hard">Hard (0.5s - 5.5s)</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Structure 3: Clickable Test Area -->
+        <main id="reflex-box" class="state-idle">
+            <h2 id="box-title">Click "Start Test" Below</h2>
+            <p id="box-subtitle">Wait for green, then click as fast as you can.</p>
+        </main>
+
+        <!-- Structure 4: Action Buttons -->
+        <section class="button-group">
+            <button id="start-btn" class="btn primary">Start Test</button>
+            <button id="reset-btn" class="btn secondary">Reset History</button>
+        </section>
+
+        <!-- Structure 5: Stats & Attempt History List -->
+        <section class="stats-panel">
+            <div class="stat-cards">
+                <div class="stat-card">
+                    <span>Best Time</span>
+                    <strong id="best-time">-- ms</strong>
+                </div>
+                <div class="stat-card">
+                    <span>Average Time</span>
+                    <strong id="avg-time">-- ms</strong>
+                </div>
+            </div>
+
+            <h3>Recent Attempts</h3>
+            <ul id="history-list">
+                <li class="empty-msg">No attempts recorded yet.</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- External JS file link -->
+    <script src="script.js"></script>
+</body>
+</html>

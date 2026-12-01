@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.app-container {
+    background: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* Controls Section */
+.controls-panel {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #475569;
+}
+
+.input-group input,
+.input-group select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+/* Clickable Reflex Arena */
+#reflex-box {
+    height: 220px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Dynamic Box States */
+.state-idle {
+    background-color: #3b82f6; /* Blue */
+}
+
+.state-waiting {
+    background-color: #ef4444; /* Red */
+}
+
+.state-ready {
+    background-color: #22c55e; /* Green */
+}
+
+.state-early {
+    background-color: #f59e0b; /* Amber */
+}
+
+#box-title {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.primary {
+    background-color: #0f172a;
+    color: #ffffff;
+}
+
+.secondary {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+/* Stats & History */
+.stat-cards {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-card span {
+    display: block;
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.stat-card strong {
+    font-size: 1.3rem;
+    color: #0f172a;
+}
+
+.stats-panel h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 6px;
+}
+
+#history-list {
+    list-style: none;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+#history-list li {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.empty-msg {
+    color: #94a3b8;
+    justify-content: center !important;
+}
